@@ -1,0 +1,6 @@
+### The course of writing this program
+The best way to understand how this projects' implementation has unfolded is to look at (closed) [issues](https://github.com/rumaak/routing_discrete_simulation/issues) and (closed) [pull requests](https://github.com/rumaak/routing_discrete_simulation/pulls) of this project.
+
+Looking back, there were several things that really helped me on the way to develop this program, as well as some that slowed me down. One of the very important concepts I tried to stick with (and that helped) was that the program should be runnable (and so debuggable) at all times. This also forced me to work iteratively, building a simpler version of the final program before proceeding to implement more complex things. Another important thing to do was to write down every issue I encountered, finish what I was currently doing, and then proceed to solve the issue later.
+
+What held me back was my indecision in what `Simulation` and `Model` really represent. Because of that every functionality concerning simulation took longer to implement, as I wasn't completely sure where precisely does it fit. It also forced me to refactor those two classes, which again took some time - even though doing precisely this refactoring early on could've saved me much more time in long run.
