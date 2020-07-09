@@ -1,0 +1,6 @@
+### Not implemented features
+To my knowledge, everything in task specification I provided before starting this project was implemented. However, there are some ideas, that could've been implemented, but there wasn't time to do so. Open [issues](https://github.com/rumaak/routing_discrete_simulation/issues) with flag **possible feature** are those ideas.
+
+One of those is parameterization of Discrete Gaussian distribution. I didn't really consider this to be very important, as choice of packet distribution wasn't a priority in the first place. However, it still holds that it would be nice to have the ability to adjust the packet distribution to users' liking.
+
+Second one is simulation series. This one is more interesting and its' implementation would make sense, however for lack of time, I chose not to implement it. The way this would work is the user would pick some simulation variable (perhaps even some device property) and tell the program values of this variable to be used for simulation. The program would then proceed to do a separate simulation for each of the values supplied. Results could then be for example plotted into a graph.
