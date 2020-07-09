@@ -23,3 +23,7 @@ Set of simulation parameters.
 - Probability of being malicious - [0, 1]
 - Number attempts to send packet - [1, 100]
 - Packet timeout - [1, `ulong.MaxValue`]
+- Random seed - [0, `int.MaxValue`]
+
+#### Save folder
+When no folder is specified, file with results isn't saved. Otherwise any folder without limited write permissions is OK. Even if the folder specified isn't valid, the program will carry out the simulation and at the end prompt user with the error that occured.
