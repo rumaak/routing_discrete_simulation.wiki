@@ -19,7 +19,7 @@ Another thing to note is that every computer in network has to be reachable from
 Set of simulation parameters.
 
 - Total number of packets - [0, `ulong.MaxValue`]
-- Send packets until - [0, `ulong.MaxValue`]
+- Send packets until - [0, `ulong.MaxValue`-1]
 - Probability of being malicious - [0, 1]
 - Number attempts to send packet - [1, 100]
 - Packet timeout - [1, `ulong.MaxValue`]
